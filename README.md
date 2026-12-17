@@ -2,9 +2,9 @@
 
 VAMDOM is an ambitious browser and creative-platform project. This repository is being built in reviewable stages so that previews stay honest about what is and is not connected.
 
-## Published preview
+## Deployment
 
-The Stage 1 static site is published at <https://rocksoncoffie73-oss.github.io/VamDom-/>.
+The GitHub Pages deployment workflow is ready. Enable **Settings → Pages → Build and deployment → Source → GitHub Actions** once in the repository to activate publishing. After that, pushes to `main` deploy automatically to <https://rocksoncoffie73-oss.github.io/VamDom-/>.
 
 ## Stage 1 — Foundation preview
 
