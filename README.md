@@ -2,6 +2,10 @@
 
 VAMDOM is an ambitious browser and creative-platform project. This repository is being built in reviewable stages so that previews stay honest about what is and is not connected.
 
+## Published preview
+
+The Stage 1 static site is published at <https://rocksoncoffie73-oss.github.io/VamDom-/>.
+
 ## Stage 1 — Foundation preview
 
 **Status: implemented**
